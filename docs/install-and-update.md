@@ -2,12 +2,12 @@
 
 ## 安装包
 
-当前发布 Windows x64 安装程序。请从维护者的正式 Releases 获取安装包，不要使用 Issue 评论里陌生人提供的附件。公开发布前的准备目录不是已发布版本。
+从 [v0.3.11 内测版](https://github.com/TenetUAV/cothinking-harness/releases/tag/v0.3.11) 的 Assets 下载 Windows x64 安装程序和同版 `SHA256SUMS.txt`。请勿使用 Issue 评论里陌生人提供的附件。
 
-下载后可使用同一 Release 中的 `SHA256SUMS.txt` 校验文件完整性：
+在下载目录打开 PowerShell，运行以下命令校验文件完整性。
 
 ```powershell
-Get-FileHash -LiteralPath '.\CoThinking-Harness-v0.3.8-windows-x64-setup.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\CoThinking-Harness-v0.3.11-windows-x64-setup.exe' -Algorithm SHA256
 ```
 
 将结果与校验文件逐字对照。文件哈希验证完整性，不替代发布者身份和数字签名验证。若 Windows 提示未知发布者，先核对发布来源与校验结果，不要关闭系统安全功能。
@@ -16,7 +16,9 @@ Get-FileHash -LiteralPath '.\CoThinking-Harness-v0.3.8-windows-x64-setup.exe' -A
 
 应用发现新版本会显示提示，由用户决定是否下载与重启更新。也可在设置中手动检查。关闭更新提示不影响继续使用当前版本，工作区保留更新入口。
 
-具备可用基线时更新器可使用差分下载；基线缺失、损坏或不兼容时可能回退完整包。不要承诺每次更新的固定下载大小。
+缓存中有匹配的旧版安装包时，更新器可以只下载变化的部分。缓存缺失、损坏或不兼容时，可能会回退到完整下载。GitHub 和应用内更新分别发布，显示的版本可能不同。
+
+如果旧版因项目目录缺失而无法完成更新，请彻底退出应用，备份 `%APPDATA%\CoThinkingHarness` 和仍存在的项目目录，再用完整安装包覆盖安装，无需卸载。升级不会恢复已删除的文件。
 
 普通退出不会替用户安装待更新版本。安装前请结束正在运行的共思或材料任务，保留本地备份。
 

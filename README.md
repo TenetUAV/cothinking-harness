@@ -4,7 +4,11 @@
 
 交流网站：[共思个人使用交流网站](https://cothinkharness.com)
 
-本仓库用于介绍、使用说明、问题反馈与 Windows 安装包发布，**不包含应用完整源码**。当前准备版本为 **v0.3.9**；实际可下载版本以本仓库 Releases 为准。首次公开发布由维护者确认后操作。
+**[下载 v0.3.11 内测版（Windows x64）](https://github.com/TenetUAV/cothinking-harness/releases/tag/v0.3.11)** · [快速上手](docs/quick-start.md) · [安装与校验](docs/install-and-update.md)
+
+首次打开即可选择 **仅在本机使用**，无需注册。好友和多人协作需要登录。新用户请先向维护者获取激活码，已有账号使用邮箱验证码登录。
+
+本仓库提供产品介绍、使用说明、问题反馈和 Windows 安装包。GitHub 自动生成的 Source code 压缩包只包含本仓库文档，**不包含完整应用源码**。
 
 ## 它能做什么
 
@@ -17,10 +21,10 @@
 
 ## 开始使用
 
-1. 打开本仓库的 **Releases**，选择维护者已发布的版本。下载安装文件名含 `windows-x64-setup.exe` 的文件。
-2. 运行安装程序。后续安装版本会覆盖应用文件，项目和配置与应用目录分开保存。
-3. 首次联网登录后，可以离线使用本机已有的本地功能。AI 对话仍需要可用的模型 API 和网络；在线协作另需激活资格。
-4. 在设置中配置自己的模型 API。**不要把 API Key、密码、验证码或私钥提交到本仓库。**
+1. 打开 [Releases](https://github.com/TenetUAV/cothinking-harness/releases)，在版本的 Assets 中下载以 `windows-x64-setup.exe` 结尾的文件及 `SHA256SUMS.txt`。
+2. [校验安装包](docs/install-and-update.md)后运行安装程序。升级前请备份项目和聊天，沿用原安装目录即可覆盖升级。
+3. 选择“仅在本机使用”，或登录已有账号。注册新账号需要维护者发放的激活码和邮箱验证码，注册成功即激活在线资格。项目邀请链接另行使用。
+4. 在设置中配置自己的模型 API。使用在线模型需要连接对应的模型服务。**请勿在仓库或反馈中提交模型密钥、密码、激活码、验证码或私钥。**
 5. 新建项目并选择工作目录，在主对话说明现状和目标，查看 AI 建议，再决定采用哪些内容。
 
 请先阅读 [快速上手](docs/quick-start.md) 和 [数据与隐私说明](docs/data-and-privacy.md)。具体系统要求与下载检查见 [安装与更新](docs/install-and-update.md)。
